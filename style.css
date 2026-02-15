@@ -1,0 +1,55 @@
+.raditel element {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fafafa;
+  font-family: "Open Sans", sans-serif;
+  position: relative
+  ;
+  top: 0;
+  left: 200px;
+  
+}
+
+.container {
+  position: relative;
+  display: inline-block;
+  max-width: 700px;
+}
+
+.quote-icon {
+  font-size: 60px;
+  color: #d3d3d3;
+  position: absolute;
+}
+
+.before {
+  top: -20px;
+  left: -60px;
+}
+
+.quote-icon.right {
+  bottom: -20px;
+  right: -60px;
+}
+
+.quote-text {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px 0;
+}
+
+.line {
+  width: 80px;
+  height: 1px;
+  background: #ccc;
+  border: none;
+  margin: 20px auto;
+}
+
+.quote-author {
+  font-weight: 600;
+  color: #222;
+  font-size: 18px;
+}
